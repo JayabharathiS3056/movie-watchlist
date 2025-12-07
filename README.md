@@ -1,16 +1,28 @@
-# React + Vite
+# 🎬 Movie Watchlist
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based web application to keep track of movies you want to watch. Fetches movie data from **IMDb API** and has a clean, responsive design using **Bootstrap**.  
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- Search movies using **IMDb API**.  
+- Add movies to your watchlist.  
+- Remove movies from the watchlist.  
+- Designed with **Bootstrap**.  
+- Persistent watchlist using browser **localStorage**.  
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 💻 Technologies Used
+- **React.js**  
+- **Bootstrap 5**  
+- **JavaScript (ES6)**  
+- **IMDb API**  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Usage
+
+1. Search for movies using the search bar.  
+2. Click **Add to Watchlist** to save your favorite movies.  
+3. View and manage your watchlist anytime.
