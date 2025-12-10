@@ -1,6 +1,6 @@
 # 🎬 Movie Watchlist
 
-A React-based web application to keep track of movies you want to watch. Fetches movie data from **IMDb API** and has a clean, responsive design using **Bootstrap**.  
+A React-based web application to keep track of movies you want to watch. Fetches movie data from **IMDb API** and has a clean design using **Bootstrap**.  
 
 ---
 
